@@ -1,0 +1,266 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.evaluation-page{
+  min-height:100vh;
+  padding:40px;
+  background:#0f172a;
+  color:white;
+}
+
+/* START SCREEN */
+
+.start-evaluation-card{
+  max-width:700px;
+  margin:auto;
+  text-align:center;
+  background:#1e293b;
+  padding:50px;
+  border-radius:25px;
+}
+
+.start-evaluation-card h1{
+  margin-bottom:20px;
+}
+
+.start-evaluation-card p{
+  color:#cbd5e1;
+  margin-bottom:30px;
+  font-size:18px;
+}
+
+.evaluate-btn{
+  border:none;
+  background:#3b82f6;
+  color:white;
+  padding:15px 35px;
+  border-radius:12px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size:16px;
+}
+
+/* REPORT */
+
+.report-container{
+  max-width:1200px;
+  margin:auto;
+}
+
+/* HEADER */
+
+.report-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:40px;
+}
+
+.report-header h1{
+  font-size:32px;
+}
+
+.status-badge{
+  background:#22c55e;
+  padding:12px 25px;
+  border-radius:25px;
+  font-weight:bold;
+}
+
+/* SCORES */
+
+.score-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.score-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  transition:.3s;
+}
+
+.score-card:hover{
+  transform:translateY(-5px);
+}
+
+.score-card h3{
+  margin-bottom:15px;
+}
+
+.score-card h2{
+  color:#22c55e;
+}
+
+/* RESULT */
+
+.result-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+.result-card h2{
+  margin-bottom:20px;
+}
+
+.result-badge{
+  display:inline-block;
+  background:#f59e0b;
+  color:white;
+  padding:15px 40px;
+  border-radius:30px;
+  font-size:22px;
+  font-weight:bold;
+}
+
+/* FEEDBACK */
+
+.feedback-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:30px;
+}
+
+.feedback-card h2{
+  margin-bottom:20px;
+}
+
+.feedback-card pre{
+  white-space:pre-wrap;
+  font-family:inherit;
+  line-height:1.8;
+  color:#e2e8f0;
+}
+
+/* BUTTONS */
+
+.action-buttons{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+}
+
+.download-btn{
+  border:none;
+  background:#22c55e;
+  color:white;
+  padding:15px 30px;
+  border-radius:12px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.retry-btn{
+  border:none;
+  background:#ef4444;
+  color:white;
+  padding:15px 30px;
+  border-radius:12px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .report-header{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+  }
+
+  .action-buttons{
+    flex-direction:column;
+  }
+
+  .download-btn,
+  .retry-btn{
+    width:100%;
+  }
+
+  .evaluation-page{
+    padding:20px;
+  }
+}
+
+.overall-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.overall-score{
+  font-size:55px;
+  font-weight:bold;
+  color:#22c55e;
+}
+
+.result-section{
+  text-align:center;
+  margin:30px 0;
+}
+
+.badge-result{
+  padding:15px 40px;
+  border-radius:30px;
+  color:white;
+  font-size:22px;
+  font-weight:bold;
+}
+
+.hire{
+  background:#22c55e;
+}
+
+.consider{
+  background:#f59e0b;
+}
+
+.reject{
+  background:#ef4444;
+}
+
+.summary-card,
+.strength-card,
+.weakness-card,
+.improvement-card{
+  background:#1e293b;
+  padding:30px;
+  border-radius:20px;
+  margin-bottom:25px;
+}
+
+.summary-card h2,
+.strength-card h2,
+.weakness-card h2,
+.improvement-card h2{
+  margin-bottom:20px;
+}
+
+.strength-card ul,
+.weakness-card ul,
+.improvement-card ul{
+  list-style:none;
+  padding:0;
+}
+
+.strength-card li,
+.weakness-card li,
+.improvement-card li{
+  margin-bottom:12px;
+  font-size:17px;
+}
